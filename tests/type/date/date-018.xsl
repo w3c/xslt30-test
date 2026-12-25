@@ -12,7 +12,7 @@ xmlns:xs="http://www.w3.org/2001/XMLSchema" exclude-result-prefixes="xs">
     <A>
     <out><xsl:value-of select="xs:dateTime('1996-12-23T13:13:00') &lt;= $now"
                                /></out>
-    <out><xsl:value-of select="xs:dateTime('2026-12-23T13:13:00') &lt;= $now"
+    <out><xsl:value-of select="xs:dateTime('9999-12-23T13:13:00') &lt;= $now"
                                /></out>
     </A>                               
   </xsl:template>
